@@ -1,0 +1,45 @@
+# pubspec.yaml (fixed: merged duplicate 'flutter:' and corrected asset path)
+name: airlink_app
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.7 # <-- add here if you use SVG placeholders
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.2
+  http: ^1.5.0
+  geolocator: ^14.0.2
+  flutter_map: ^8.2.2
+  font_awesome_flutter: ^10.12.0
+  latlong2: ^0.9.1
+  shared_preferences: ^2.5.3
+  provider: ^6.1.5+1
+  flutter_localizations:
+    sdk: flutter
+  image_picker: ^1.2.1
+  geocoding: ^4.0.0
+  local_auth: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  # ensure material icons
+  uses-material-design: true
+
+  assets:
+    - assets/images/paris.png
+    - assets/images/dubai.png
+    - assets/images/tokyo.png
+    - assets/images/newyork.png
