@@ -1,6 +1,6 @@
-# airlink_app
+# Portfolio (AirLink App)
 
-A new Flutter project.
+Web / Mobile application developed with React / Flutter for academic & professional purposes
 
 ## Getting Started
 
